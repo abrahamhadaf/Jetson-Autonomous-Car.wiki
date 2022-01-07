@@ -1,1 +1,11 @@
-Welcome to the Jetson-Autonomous-Car wiki!
+Dec 15th - 4:30-6:30PM Abraham and Jared met to create project sudo code on this document, created git Repo, used openCV and tested the macbook camera to achieve future goals involving YOLO, next time we need to start on jetson OS and show remote access capabilities.
+
+Dec 27th - Abraham and Ameek showed up and built a lab for the Jetson and RC car. In the process of creating the environment. Installed virtual machine Ubuntu to install Jetpack on the Nvidia Jetson 
+
+Dec 29- Ameek and Sam Downloaded vagrant. Successfully enabled detection of Jetson. Increased the size of the VM to 200GB. Problem: losing connection of jetson while flashing.  
+https://forums.developer.nvidia.com/t/how-do-i-fix-not-enough-disk-space-to-install-issue-for-sdk-manager-1-1-0-6343/120989/11
+
+Dec 30 - Ameek, Abraham, and Sam successfully installed the environment and Jetpack on the Nvidia Jetson TX2. Installed python, vscode, and arduino IDE on the Jetson. Tested out webcam and was successful. SSH not successful
+
+Dec 31 - Ameek, Abraham and Sam connected the pins from the motor to the pwm. Result was unsuccessful, diagnosis suggests the battery is faulty. 
+
