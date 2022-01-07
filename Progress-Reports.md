@@ -9,3 +9,13 @@ Dec 30 - Ameek, Abraham, and Sam successfully installed the environment and Jetp
 
 Dec 31 - Ameek, Abraham and Sam connected the pins from the motor to the pwm. Result was unsuccessful, diagnosis suggests the battery is faulty. 
 
+01/03/22
+TODO: 
+- Invite everyone to GitHub
+- Get a battery, Friday 2-5pm open lab hours in Kemper
+- Incorporate Git issues, milestones, labels and teams
+- Create milestones
+- Literature survey and write about a topic on:
+https://developer.nvidia.com/embedded/community/jetson-projects
+https://jetbot.org/master/getting_started.html
+
