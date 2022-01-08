@@ -19,3 +19,8 @@ TODO:
 https://developer.nvidia.com/embedded/community/jetson-projects
 https://jetbot.org/master/getting_started.html
 
+01/07/22
+- Tried multiple methods on getting the motor running
+- Attended Kartik's office hours for information on the motor and was referred to jetson hacks as a source. Figured out that we need the RC controller to calibrate the motor control
+- Researched different methodologies on how Arduino Pwm is connected with the Traxass ESC
+- Researched on how to apply YOLO on Jetson
