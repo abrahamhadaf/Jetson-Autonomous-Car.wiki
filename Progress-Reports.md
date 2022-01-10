@@ -24,3 +24,9 @@ https://jetbot.org/master/getting_started.html
 - Attended Kartik's office hours for information on the motor and was referred to jetson hacks as a source. Figured out that we need the RC controller to calibrate the motor control
 - Researched different methodologies on how Arduino Pwm is connected with the Traxass ESC
 - Researched on how to apply YOLO on Jetson
+
+01/10/22
+-Installed latest dependencies i.e Pythorch, YOLOv5: resource: https://qengineering.eu/install-pytorch-on-jetson-nano.html
+-Implemented and run image detection
+-Discovered camera running on Jetson TX2 platform instead of the USB Camera 
+-Image detection of multiple images successful!  
