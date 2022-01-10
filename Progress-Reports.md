@@ -29,4 +29,6 @@ https://jetbot.org/master/getting_started.html
 - Installed latest dependencies i.e Pythorch, YOLOv5: resource: https://qengineering.eu/install-pytorch-on-jetson-nano.html
 - Implemented and run image detection
 - Discovered camera running on Jetson TX2 platform instead of the USB Camera 
-- Image detection of multiple images successful!  
+- Image detection of multiple images successful!
+   - Reference: https://github.com/amirhosseinh77/JetsonYolo
+
