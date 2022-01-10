@@ -11,11 +11,11 @@ Dec 31 - Ameek, Abraham and Sam connected the pins from the motor to the pwm. Re
 
 01/03/22
 TODO: 
-- Invite everyone to GitHub
-- Get a battery, Friday 2-5pm open lab hours in Kemper
-- Incorporate Git issues, milestones, labels and teams
-- Create milestones
-- Literature survey and write about a topic on:
+[x] Invite everyone to GitHub
+[x] Get a battery, Friday 2-5pm open lab hours in Kemper
+[x] Incorporate Git issues, milestones, labels and teams
+[x] Create milestones
+[ ] Literature survey and write about a topic on:
 https://developer.nvidia.com/embedded/community/jetson-projects
 https://jetbot.org/master/getting_started.html
 
