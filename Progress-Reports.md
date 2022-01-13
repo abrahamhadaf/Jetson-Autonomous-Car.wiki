@@ -32,3 +32,7 @@ https://jetbot.org/master/getting_started.html
 - Image detection of multiple images successful!
    - Reference: https://github.com/amirhosseinh77/JetsonYolo
 
+01/12/22
+- Lane 'Line detection code.py' created, currently located on Jetson
+
+
