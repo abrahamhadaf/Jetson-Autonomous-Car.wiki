@@ -35,4 +35,8 @@ https://jetbot.org/master/getting_started.html
 01/12/22
 - Lane 'Line detection code.py' created, currently located on Jetson
 
+01/14/22
+- Calibrated the ESC. Throttle is working only on the same channel
+- Research JetsonHacks videos
+- Started on Progress Report #1
 
