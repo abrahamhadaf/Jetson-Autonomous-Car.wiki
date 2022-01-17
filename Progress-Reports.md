@@ -40,3 +40,7 @@ https://jetbot.org/master/getting_started.html
 - Research JetsonHacks videos
 - Started on Progress Report #1
 
+01/17/22
+- Successfully wired the PCA to the Nvidia Jetson. (PCA detected)
+- Worked on lane line detection programming. Scipy needs to be upgraded to latest version but taking long to install
+- Installed QT creator and followed necessary steps but encountered issue (resources indicate the JetPack version is not compatible with the JetsonHacks method)
