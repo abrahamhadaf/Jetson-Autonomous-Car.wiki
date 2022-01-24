@@ -48,5 +48,5 @@ https://jetbot.org/master/getting_started.html
 01/21/22
 - Debugged some code-error issues from Qt creator. Acknowledgment: Kartik
 - Found PWM limits for throttle and servo
-	Issue: When finding limit for throttle, servo responded instead 
+	- Issue: When finding limit for throttle, servo responded instead 
 
