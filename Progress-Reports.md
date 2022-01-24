@@ -44,3 +44,9 @@ https://jetbot.org/master/getting_started.html
 - Successfully wired the PCA to the Nvidia Jetson. (PCA detected)
 - Worked on lane line detection programming. Scipy needs to be upgraded to latest version but taking long to install
 - Installed QT creator and followed necessary steps but encountered issue (resources indicate the JetPack version is not compatible with the JetsonHacks method)
+
+01/21/22
+- Debugged some code-error issues from Qt creator. Acknowledgment: Kartik
+- Found PWM limits for throttle and servo
+	Issue: When finding limit for throttle, servo responded instead 
+
