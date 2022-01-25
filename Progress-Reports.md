@@ -50,3 +50,9 @@ https://jetbot.org/master/getting_started.html
 - Found PWM limits for throttle and servo
 	- Issue: When finding limit for throttle, servo responded instead 
 
+01/24/22
+- Identified that the YOLOv5 is operating at 29.99 FPS. 
+- Contacted Publisher for verification
+- Removed Bounding boxes from the output, no change in FPS seen
+- Tried removing Batch Normalization, no change in FPS seen
+- Recommend using Tiny-YOLOv5 for faster FPS
