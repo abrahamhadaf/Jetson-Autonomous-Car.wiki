@@ -56,3 +56,8 @@ https://jetbot.org/master/getting_started.html
 - Removed Bounding boxes from the output, no change in FPS seen
 - Tried removing Batch Normalization, no change in FPS seen
 - Recommend using Tiny-YOLOv5 for faster FPS
+
+01/28/22
+- Connected controller to Jetson properly
+- Servo works perfectly using JetsonHacks Servo Kit
+- Struggling to get throttle working with PCA
