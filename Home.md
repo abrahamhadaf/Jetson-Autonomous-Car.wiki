@@ -1,1 +1,69 @@
-Welcome to the Jetson-Autonomous-Car wiki!
+Dec 15th - 4:30-6:30PM Abraham and Jared met to create project sudo code on this document, created git Repo, used openCV and tested the macbook camera to achieve future goals involving YOLO, next time we need to start on jetson OS and show remote access capabilities.
+
+Dec 27th - Abraham and Ameek showed up and built a lab for the Jetson and RC car. In the process of creating the environment. Installed virtual machine Ubuntu to install Jetpack on the Nvidia Jetson 
+
+Dec 29- Ameek and Sam Downloaded vagrant. Successfully enabled detection of Jetson. Increased the size of the VM to 200GB. Problem: losing connection of jetson while flashing.  
+https://forums.developer.nvidia.com/t/how-do-i-fix-not-enough-disk-space-to-install-issue-for-sdk-manager-1-1-0-6343/120989/11
+
+Dec 30 - Ameek, Abraham, and Sam successfully installed the environment and Jetpack on the Nvidia Jetson TX2. Installed python, vscode, and arduino IDE on the Jetson. Tested out webcam and was successful. SSH not successful
+
+Dec 31 - Ameek, Abraham and Sam connected the pins from the motor to the pwm. Result was unsuccessful, diagnosis suggests the battery is faulty. 
+
+01/03/22
+TODO: 
+- Invite everyone to GitHub
+- Get a battery, Friday 2-5pm open lab hours in Kemper
+- Incorporate Git issues, milestones, labels and teams
+- Create milestones
+- Literature survey and write about a topic on:
+https://developer.nvidia.com/embedded/community/jetson-projects
+https://jetbot.org/master/getting_started.html
+
+01/07/22
+- Tried multiple methods on getting the motor running
+- Attended Kartik's office hours for information on the motor and was referred to jetson hacks as a source. Figured out that we need the RC controller to calibrate the motor control
+- Researched different methodologies on how Arduino Pwm is connected with the Traxass ESC
+- Researched on how to apply YOLO on Jetson
+
+01/10/22
+- Installed latest dependencies i.e Pythorch, YOLOv5: resource: https://qengineering.eu/install-pytorch-on-jetson-nano.html
+- Implemented and run image detection
+- Discovered camera running on Jetson TX2 platform instead of the USB Camera 
+- Image detection of multiple images successful!
+   - Reference: https://github.com/amirhosseinh77/JetsonYolo
+
+01/12/22
+- Lane 'Line detection code.py' created, currently located on Jetson
+
+01/14/22
+- Calibrated the RC Car with controller. Throttle is working only on the same channel
+- Research JetsonHacks videos
+- Started on Progress Report #1
+
+01/17/22
+- Successfully wired the PCA to the Nvidia Jetson. (PCA detected)
+- Worked on lane line detection programming. Scipy needs to be upgraded to latest version but taking long to install
+- Installed QT creator and followed necessary steps but encountered issue (resources indicate the JetPack version is not compatible with the JetsonHacks method)
+
+01/21/22
+- Debugged some code-error issues from Qt creator. Acknowledgment: Kartik
+- Found PWM limits for throttle and servo
+	- Issue: When finding limit for throttle, servo responded instead 
+
+01/24/22
+- Identified that the YOLOv5 is operating at 29.99 FPS. 
+- Contacted Publisher for verification
+- Removed Bounding boxes from the output, no change in FPS seen
+- Tried removing Batch Normalization, no change in FPS seen
+- Recommend using Tiny-YOLOv5 for faster FPS
+
+01/28/22
+- Connected controller to Jetson properly
+- Servo works perfectly using JetsonHacks Servo Kit
+- Struggling to get throttle working with PCA
+
+01/31/22
+- Solved problem with Servo for PCA
+- kit.servo[0].angle = 100 is min for throttle
+- 50 full left, 100 neutral, 150 full right
+- Able to switch b/w on board Jetson camera and USB camera
