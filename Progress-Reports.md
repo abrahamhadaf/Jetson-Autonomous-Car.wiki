@@ -66,3 +66,4 @@ https://jetbot.org/master/getting_started.html
 - Solved problem with Servo for PCA
 - kit.servo[0].angle = 100 is min for throttle
 - 50 full left, 100 neutral, 150 full right
+- Able to switch b/w on board Jetson camera and USB camera
