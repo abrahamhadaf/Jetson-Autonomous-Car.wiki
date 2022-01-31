@@ -61,3 +61,8 @@ https://jetbot.org/master/getting_started.html
 - Connected controller to Jetson properly
 - Servo works perfectly using JetsonHacks Servo Kit
 - Struggling to get throttle working with PCA
+
+01/31/22
+- Solved problem with Servo for PCA
+  kit.servo[0].angle = 100 is min for throttle
+  50 full left, 100 neutral, 150 full right
