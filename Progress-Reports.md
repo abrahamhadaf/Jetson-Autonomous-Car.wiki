@@ -92,3 +92,5 @@ Stop sign function is much more functional, after stop sign is detected, there i
 We also implemented a stop function when a person is detected
 
 We are currently working on the servo, if there is an inanimate object then the car should go around the object. However, due to the FPS issue there are many delays
+
+Figured out the reason why our throttle values were inconsistent, whenever we'd arm the esc it would change modes to sport mode, racing mode, or training mode which requires different values of throttle
