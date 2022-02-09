@@ -96,3 +96,7 @@ USB fish camera: 4-5
 - Figured out the reason why our throttle values were inconsistent, whenever we'd arm the esc it would change modes to sport mode, racing mode, or training mode which requires different values of throttle
 
 - Added execution time to code and printed out values of bounding boxes to determine the distance needed to stop when a stop sign is detected
+
+02/09/22
+- Added Servo control using bounding box calculation
+- If person is on the left then car steers right vice versa
