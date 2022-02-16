@@ -100,3 +100,11 @@ USB fish camera: 4-5
 02/09/22
 - Added Servo control using bounding box calculation
 - If person is on the left then car steers right vice versa
+
+02/14/22
+- Tried to set up depth camera, installed realviewer for intellisense. Was successful
+- Problems with depth camera with python, python modules are not compatible with our nvidia jetson arm processor
+
+02/16/22
+- Figured out that depth camera needs to be connected to usb 3.0 hub not 2.0 which is the current splitter we have
+- Attempted to run the car on the ground, issues with PWM afterwards. Debugged and checked the battery which was dead
