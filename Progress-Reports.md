@@ -108,3 +108,7 @@ USB fish camera: 4-5
 02/16/22
 - Figured out that depth camera needs to be connected to usb 3.0 hub not 2.0 which is the current splitter we have
 - Attempted to run the car on the ground, issues with PWM afterwards. Debugged and checked the battery which was dead
+
+02/21/22
+- Attempted to throttle the car
+- ESC fried and not functional
