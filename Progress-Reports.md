@@ -112,3 +112,8 @@ USB fish camera: 4-5
 02/21/22
 - Attempted to throttle the car
 - ESC fried and not functional
+
+02/23/22
+- Got depth camera working! Can code through python module
+- Implemented depth calculations to YOLO
+- Integrated depth distance to bounding boxes
