@@ -117,3 +117,6 @@ USB fish camera: 4-5
 - Got depth camera working! Can code through python module
 - Implemented depth calculations to YOLO
 - Integrated depth distance to bounding boxes
+
+02/25/22
+- Remote Desktop now working on Nvidia Jetson using No Machine
