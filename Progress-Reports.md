@@ -120,3 +120,7 @@ USB fish camera: 4-5
 
 02/25/22
 - Remote Desktop now working on Nvidia Jetson using No Machine
+
+02/28/22
+- Optimized code structure
+- Worked on PowerPoint
