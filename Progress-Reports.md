@@ -124,3 +124,8 @@ USB fish camera: 4-5
 02/28/22
 - Optimized code structure
 - Worked on PowerPoint
+
+03/02/22
+- Added code for car avoidance for a person
+- Fixed bug with stop sign distance
+- Worked on presentation
